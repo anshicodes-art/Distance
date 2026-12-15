@@ -8,7 +8,7 @@
 .control-panel {
     -fx-background-color: linear-gradient(to bottom, #ffffff, #f8f9fa);
     -fx-background-radius: 10;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 10, 0, 0, 2);
     -fx-border-color: #dee2e6;
     -fx-border-radius: 10;
     -fx-border-width: 1;
@@ -22,7 +22,7 @@
 .algorithm-panel {
     -fx-background-color: linear-gradient(to bottom, #ffffff, #f8f9fa);
     -fx-background-radius: 10;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 10, 0, 0, 2);
     -fx-border-color: #dee2e6;
     -fx-border-radius: 10;
     -fx-border-width: 1;
@@ -36,7 +36,7 @@
 .info-panel {
     -fx-background-color: linear-gradient(to right, #ffffff, #f8f9fa);
     -fx-background-radius: 10;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 10, 0, 0, 2);
     -fx-border-color: #dee2e6;
     -fx-border-radius: 10;
     -fx-border-width: 1;
@@ -50,18 +50,18 @@
     -fx-border-color: #dee2e6;
     -fx-border-width: 2;
     -fx-border-radius: 5;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 15, 0, 0, 3);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 15, 0, 0, 3);
 }
 
 /* Enhanced Maze Cell Styles */
 .maze-cell {
     -fx-stroke: #d3d3d3;
     -fx-stroke-width: 0.5;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 2, 0, 1, 0);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 2, 0, 1, 0);
 }
 
 .maze-cell:hover {
-    -fx-effect: dropshadow(gaussian, rgba(0,123,255,0.3), 5, 0, 2, 0);
+    -fx-effect: dropshadow(gaussian, rgba(0, 123, 255, 0.3), 5, 0, 2, 0);
 }
 
 /* Path Cell Styles */
@@ -98,14 +98,14 @@
     -fx-fill: #228b22;
     -fx-stroke: #006400;
     -fx-stroke-width: 3.0;
-    -fx-effect: dropshadow(gaussian, rgba(34,139,34,0.5), 8, 0, 3, 0);
+    -fx-effect: dropshadow(gaussian, rgba(34, 139, 34, 0.5), 8, 0, 3, 0);
 }
 
 .end-cell {
     -fx-fill: #dc143c;
     -fx-stroke: #8b0000;
     -fx-stroke-width: 3.0;
-    -fx-effect: dropshadow(gaussian, rgba(220,20,60,0.5), 8, 0, 3, 0);
+    -fx-effect: dropshadow(gaussian, rgba(220, 20, 60, 0.5), 8, 0, 3, 0);
 }
 
 /* Obstacle Cell Styles */
@@ -127,7 +127,7 @@
     -fx-fill: #ffd700;
     -fx-stroke: #ffa500;
     -fx-stroke-width: 2.0;
-    -fx-effect: dropshadow(gaussian, rgba(255,215,0,0.5), 8, 0, 3, 0);
+    -fx-effect: dropshadow(gaussian, rgba(255, 215, 0, 0.5), 8, 0, 3, 0);
 }
 
 /* Button Styles */
@@ -138,20 +138,20 @@
     -fx-background-radius: 8;
     -fx-padding: 10 20;
     -fx-cursor: hand;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 0, 1);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 5, 0, 0, 1);
     -fx-transition: all 0.2s ease-in-out;
 }
 
 .primary-button:hover {
     -fx-background-color: linear-gradient(to bottom, #0056b3, #004085);
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 8, 0, 0, 2);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 8, 0, 0, 2);
     -fx-scale-x: 1.02;
     -fx-scale-y: 1.02;
 }
 
 .primary-button:pressed {
     -fx-background-color: linear-gradient(to bottom, #004085, #002752);
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 3, 0, 0, 1);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 3, 0, 0, 1);
     -fx-scale-x: 0.98;
     -fx-scale-y: 0.98;
 }
@@ -163,20 +163,20 @@
     -fx-background-radius: 8;
     -fx-padding: 10 20;
     -fx-cursor: hand;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 0, 1);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 5, 0, 0, 1);
     -fx-transition: all 0.2s ease-in-out;
 }
 
 .secondary-button:hover {
     -fx-background-color: linear-gradient(to bottom, #545b62, #3d4449);
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 8, 0, 0, 2);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 8, 0, 0, 2);
     -fx-scale-x: 1.02;
     -fx-scale-y: 1.02;
 }
 
 .secondary-button:pressed {
     -fx-background-color: linear-gradient(to bottom, #3d4449, #2b3035);
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 3, 0, 0, 1);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 3, 0, 0, 1);
     -fx-scale-x: 0.98;
     -fx-scale-y: 0.98;
 }
@@ -213,12 +213,12 @@
 
 .combo-box:hover {
     -fx-border-color: #007bff;
-    -fx-effect: dropshadow(gaussian, rgba(0,123,255,0.1), 3, 0, 0, 0);
+    -fx-effect: dropshadow(gaussian, rgba(0, 123, 255, 0.1), 3, 0, 0, 0);
 }
 
 .combo-box:focused {
     -fx-border-color: #007bff;
-    -fx-effect: dropshadow(gaussian, rgba(0,123,255,0.25), 5, 0, 0, 0);
+    -fx-effect: dropshadow(gaussian, rgba(0, 123, 255, 0.25), 5, 0, 0, 0);
 }
 
 /* Slider Styles */
@@ -235,13 +235,13 @@
 .slider .thumb {
     -fx-background-color: #007bff;
     -fx-background-radius: 8;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 0, 1);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 5, 0, 0, 1);
     -fx-transition: all 0.2s ease-in-out;
 }
 
 .slider .thumb:hover {
     -fx-background-color: #0056b3;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 8, 0, 0, 2);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 8, 0, 0, 2);
     -fx-scale-x: 1.1;
     -fx-scale-y: 1.1;
 }
@@ -278,7 +278,7 @@
     -fx-font-size: 11;
     -fx-text-fill: #495057;
     -fx-padding: 8;
-    -fx-effect: dropshadow(gaussian, rgba(0,123,255,0.1), 3, 0, 0, 0);
+    -fx-effect: dropshadow(gaussian, rgba(0, 123, 255, 0.1), 3, 0, 0, 0);
     -fx-min-height: 100;
     -fx-pref-height: 100;
     -fx-wrap-text: true;
@@ -290,7 +290,7 @@
 
 .info-text:focused {
     -fx-border-color: #0056b3;
-    -fx-effect: dropshadow(gaussian, rgba(0,123,255,0.2), 5, 0, 0, 0);
+    -fx-effect: dropshadow(gaussian, rgba(0, 123, 255, 0.2), 5, 0, 0, 0);
 }
 
 /* Ensure text areas are visible */
@@ -314,7 +314,7 @@
 
 /* Focus and Disabled States */
 .focused {
-    -fx-effect: dropshadow(gaussian, rgba(0,123,255,0.25), 5, 0, 0, 0);
+    -fx-effect: dropshadow(gaussian, rgba(0, 123, 255, 0.25), 5, 0, 0, 0);
 }
 
 .disabled {
@@ -322,17 +322,20 @@
 }
 
 /* Animation Transitions */
-.button, .combo-box, .slider, .radio-button {
+.button,
+.combo-box,
+.slider,
+.radio-button {
     -fx-transition: all 0.2s ease-in-out;
 }
 
 /* Enhanced Visual Effects */
 .visual-enhancement {
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 10, 0, 0, 2);
 }
 
 .visual-enhancement:hover {
-    -fx-effect: dropshadow(gaussian, rgba(0,123,255,0.2), 15, 0, 0, 3);
+    -fx-effect: dropshadow(gaussian, rgba(0, 123, 255, 0.2), 15, 0, 0, 3);
 }
 
 /* Progress Indicator Styles */
